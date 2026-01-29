@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=yurika
+POSTGRES_USER=VTLmNOBckHlRLQeDpBroIlvFhcFScFHt
+POSTGRES_PASSWORD=5DRCSzozmOtH8A9KdmIsBxmFiBmNOfjB8PW6gZPmTAL1TsOZ1gHWv8ZDWpBycEbn
